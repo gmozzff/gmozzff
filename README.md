@@ -96,6 +96,11 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 </thead>
 <tbody>
 <tr>
+<td><a href="https://github.com/gmozzff/elfscope"><b>elfscope</b></a></td>
+<td><code>Python</code> · <code>ELF</code></td>
+<td>Zero-dependency ELF32/ELF64 binary triage &amp; security analyzer (RELRO, Canary, NX, PIE, FORTIFY, entropy, dangerous symbols &amp; strings)</td>
+</tr>
+<tr>
 <td><a href="https://github.com/gmozzff/gmozzff.github.io"><b>gmozzff.github.io</b></a></td>
 <td><code>GitHub Pages</code> · <code>Shell</code></td>
 <td>Personal web &amp; technical blog site powered by GitHub Pages</td>
