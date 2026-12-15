@@ -4,7 +4,7 @@
 
 <a href="https://github.com/gmozzff">
 <img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=tamm%40gmozzff%3A~%24+whoami;Cyber+Security+Enthusiast+%7C+CTF+Player+%7C+Developer;Reverse+Engineering+%7C+Binary+Exploitation+(Pwn);Python+%7C+C+%7C+C%2B%2B+%7C+Competitive+Programming"
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=tamm%40gmozzff%3A~%24+whoami;Cyber+Security+Enthusiast+%7C+CTF+Player+%7C+Developer;Reverse+Engineering+%7C+Binary+Exploitation+(Pwn);Python+%7C+C+%7C+C%2B%2B+%7C+Low-Level+Systems"
 alt="Terminal Typing Intro"
 />
 </a>
@@ -28,10 +28,10 @@ Name        : Tamm (@gmozzff)
 Role        : Cyber Security Enthusiast | CTF Player | Developer
 Focus       : Reverse Engineering, Binary Exploitation (Pwn), Low-Level Systems
 Languages   : Python, C, C++
-Practice    : Capture The Flag (CTF) &amp; Competitive Programming
+Practice    : Capture The Flag (CTF) — RE &amp; Pwn
 Mindset     : Understand the abstraction, inspect the binary, build resilient software.</code></pre>
 
-<p>Mình theo đuổi giao điểm giữa <b>An toàn thông tin (Cyber Security)</b> và <b>Phát triển phần mềm (Software Development)</b>. Thay vì chỉ sử dụng công cụ có sẵn, mình tập trung tìm hiểu cơ chế vận hành ở tầng thấp (bộ nhớ, biên dịch, cấu trúc tệp thực thi) kết hợp với tư duy giải thuật từ lập trình thi đấu để viết script khai thác, phân tích mã nhị phân và xây dựng phần mềm hiệu quả.</p>
+<p>Mình tập trung vào mảng <b>Reverse Engineering</b>, <b>Binary Exploitation (Pwn)</b> và <b>Phát triển phần mềm</b>. Mình thích tìm hiểu cơ chế vận hành ở tầng thấp (bộ nhớ, biên dịch, cấu trúc tệp thực thi) để phân tích mã nhị phân, viết script khai thác và xây dựng phần mềm gọn sạch.</p>
 
 <h2><code>$ ./tech_stack.sh</code></h2>
 
@@ -41,15 +41,13 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <img src="https://skillicons.dev/icons?i=c,cpp,py,bash&theme=dark" alt="Programming Languages: C, C++, Python, Bash" />
 </p>
 
-<h3>Cyber Security Tools</h3>
+<h3>RE &amp; Pwn Tools</h3>
 
 <p>
 <img src="https://img.shields.io/badge/GDB-PEDA%20%2F%20pwndbg-0D1117?style=flat-square&logo=gnu&logoColor=3FB950" alt="GDB" />
 <img src="https://img.shields.io/badge/pwntools-Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF" alt="pwntools" />
 <img src="https://img.shields.io/badge/Ghidra-Reverse%20Engineering-0D1117?style=flat-square&logoColor=3FB950" alt="Ghidra" />
 <img src="https://img.shields.io/badge/IDA-Disassembler-0D1117?style=flat-square&logoColor=58A6FF" alt="IDA" />
-<img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-0D1117?style=flat-square&logo=wireshark&logoColor=58A6FF" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-0D1117?style=flat-square&logo=burpsuite&logoColor=3FB950" alt="Burp Suite" />
 </p>
 
 <h3>Development Tools &amp; Operating Systems</h3>
@@ -61,7 +59,7 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <img src="https://img.shields.io/badge/Kali%20Linux-Security%20Environment-0D1117?style=flat-square&logo=kalilinux&logoColor=58A6FF" alt="Kali Linux" />
 </p>
 
-<h2><code>$ ls -la ./security_ctf/</code></h2>
+<h2><code>$ ls -la ./re_pwn/</code></h2>
 
 <table>
 <thead>
@@ -80,16 +78,8 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <td>Memory layout, stack/heap internals, ROP chains, binary mitigations (ASLR, NX, PIE, Canary), exploit scripting with Python/pwntools</td>
 </tr>
 <tr>
-<td><b>Web Security</b></td>
-<td>HTTP request/response inspection, authentication &amp; session logic, common web vulnerability classes (OWASP)</td>
-</tr>
-<tr>
-<td><b>Digital Forensics</b></td>
-<td>File carving, packet capture (PCAP) inspection, log &amp; artifact analysis, metadata extraction</td>
-</tr>
-<tr>
-<td><b>CTF Platforms &amp; Writeups</b></td>
-<td>Practicing hands-on challenges and documenting methodology &amp; technical writeups on <a href="https://gmozzff.github.io">gmozzff.github.io</a></td>
+<td><b>CTF &amp; Writeups</b></td>
+<td>Practicing RE &amp; Pwn challenges and documenting technical writeups on <a href="https://gmozzff.github.io">gmozzff.github.io</a></td>
 </tr>
 </tbody>
 </table>
@@ -106,11 +96,6 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/gmozzff/twins"><b>twins</b></a></td>
-<td><code>C++</code></td>
-<td>Public C++ repository on <code>@gmozzff</code></td>
-</tr>
-<tr>
 <td><a href="https://github.com/gmozzff/gmozzff.github.io"><b>gmozzff.github.io</b></a></td>
 <td><code>GitHub Pages</code> · <code>Shell</code></td>
 <td>Personal web &amp; technical blog site powered by GitHub Pages</td>
@@ -123,7 +108,7 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 </tbody>
 </table>
 
-<p><sub><i>Các repository tham khảo/fork công khai khác trên hồ sơ: <a href="https://github.com/gmozzff/chirpy-starter">chirpy-starter</a> (Jekyll Chirpy template) và <a href="https://github.com/gmozzff/leetcode">leetcode</a> (Algorithm practice reference).</i></sub></p>
+<p><sub><i>Repository tham khảo/fork khác: <a href="https://github.com/gmozzff/chirpy-starter">chirpy-starter</a> (Jekyll Chirpy template).</i></sub></p>
 
 <h2><code>$ ./github_stats.py --user gmozzff</code></h2>
 
