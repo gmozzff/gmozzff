@@ -108,7 +108,6 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 </tbody>
 </table>
 
-<p><sub><i>Repository tham khảo/fork khác: <a href="https://github.com/gmozzff/chirpy-starter">chirpy-starter</a> (Jekyll Chirpy template).</i></sub></p>
 
 <h2><code>$ ./github_stats.py --user gmozzff</code></h2>
 
