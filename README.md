@@ -21,28 +21,27 @@ alt="Terminal Typing Intro"
 
 </div>
 
-$ cat about.txt
+<h2><code>$ cat about.txt</code></h2>
 
-tamm@gmozzff:~$ cat about.txt
+<pre><code>tamm@gmozzff:~$ cat about.txt
 Name        : Tamm (@gmozzff)
 Role        : Cyber Security Enthusiast | CTF Player | Developer
 Focus       : Reverse Engineering, Binary Exploitation (Pwn), Low-Level Systems
 Languages   : Python, C, C++
-Practice    : Capture The Flag (CTF) & Competitive Programming
-Mindset     : Understand the abstraction, inspect the binary, build resilient software.
+Practice    : Capture The Flag (CTF) &amp; Competitive Programming
+Mindset     : Understand the abstraction, inspect the binary, build resilient software.</code></pre>
 
+<p>Mình theo đuổi giao điểm giữa <b>An toàn thông tin (Cyber Security)</b> và <b>Phát triển phần mềm (Software Development)</b>. Thay vì chỉ sử dụng công cụ có sẵn, mình tập trung tìm hiểu cơ chế vận hành ở tầng thấp (bộ nhớ, biên dịch, cấu trúc tệp thực thi) kết hợp với tư duy giải thuật từ lập trình thi đấu để viết script khai thác, phân tích mã nhị phân và xây dựng phần mềm hiệu quả.</p>
 
-Mình theo đuổi giao điểm giữa An toàn thông tin (Cyber Security) và Phát triển phần mềm (Software Development). Thay vì chỉ sử dụng công cụ có sẵn, mình tập trung tìm hiểu cơ chế vận hành ở tầng thấp (bộ nhớ, biên dịch, cấu trúc tệp thực thi) kết hợp với tư duy giải thuật từ lập trình thi đấu để viết script khai thác, phân tích mã nhị phân và xây dựng phần mềm hiệu quả.
+<h2><code>$ ./tech_stack.sh</code></h2>
 
-$ ./tech_stack.sh
-
-Programming Languages
+<h3>Programming Languages</h3>
 
 <p>
 <img src="https://skillicons.dev/icons?i=c,cpp,py,bash&theme=dark" alt="Programming Languages: C, C++, Python, Bash" />
 </p>
 
-Cyber Security Tools
+<h3>Cyber Security Tools</h3>
 
 <p>
 <img src="https://img.shields.io/badge/GDB-PEDA%20%2F%20pwndbg-0D1117?style=flat-square&logo=gnu&logoColor=3FB950" alt="GDB" />
@@ -53,7 +52,7 @@ Cyber Security Tools
 <img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-0D1117?style=flat-square&logo=burpsuite&logoColor=3FB950" alt="Burp Suite" />
 </p>
 
-Development Tools & Operating Systems
+<h3>Development Tools &amp; Operating Systems</h3>
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vim,docker,linux,ubuntu,windows&theme=dark" alt="Dev Tools & OS" />
@@ -62,7 +61,7 @@ Development Tools & Operating Systems
 <img src="https://img.shields.io/badge/Kali%20Linux-Security%20Environment-0D1117?style=flat-square&logo=kalilinux&logoColor=58A6FF" alt="Kali Linux" />
 </p>
 
-$ ls -la ./security_ctf/
+<h2><code>$ ls -la ./security_ctf/</code></h2>
 
 <table>
 <thead>
@@ -95,7 +94,7 @@ $ ls -la ./security_ctf/
 </tbody>
 </table>
 
-$ ls -la ./projects/
+<h2><code>$ ls -la ./projects/</code></h2>
 
 <table>
 <thead>
@@ -126,7 +125,7 @@ $ ls -la ./projects/
 
 <p><sub><i>Các repository tham khảo/fork công khai khác trên hồ sơ: <a href="https://github.com/gmozzff/chirpy-starter">chirpy-starter</a> (Jekyll Chirpy template) và <a href="https://github.com/gmozzff/leetcode">leetcode</a> (Algorithm practice reference).</i></sub></p>
 
-$ ./github_stats.py --user gmozzff
+<h2><code>$ ./github_stats.py --user gmozzff</code></h2>
 
 <div align="center">
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=gmozzff&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=58A6FF&text_color=C9D1D9" alt="gmozzff GitHub Stats" />
@@ -137,7 +136,7 @@ $ ./github_stats.py --user gmozzff
 <img src="https://streak-stats.demolab.com?user=gmozzff&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="gmozzff Contribution Streak" />
 </div>
 
-$ ping gmozzff
+<h2><code>$ ping gmozzff</code></h2>
 
 <p>
 <a href="https://github.com/gmozzff">
@@ -153,8 +152,7 @@ $ ping gmozzff
 
 <div align="center">
 
-> Read the assembly. Question the assumptions. Break to understand.
-
+<pre><code>&gt; Read the assembly. Question the assumptions. Break to understand.</code></pre>
 
 <img src="https://komarev.com/ghpvc/?username=gmozzff&label=PROFILE+VIEWS&color=238636&style=flat-square" alt="Profile Views" />
 
