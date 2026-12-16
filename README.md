@@ -103,9 +103,14 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <td>Zero-dependency ELF32/ELF64 binary triage &amp; security analyzer (RELRO, Canary, NX, PIE, FORTIFY, entropy, dangerous symbols &amp; strings)</td>
 </tr>
 <tr>
+<td><a href="https://github.com/gmozzff/espkit"><b>espkit</b></a></td>
+<td><code>Python</code> · <code>ESP32</code></td>
+<td>Zero-dependency ESP32/ESP32-C3 flash dump analyzer, partition carver, Ghidra Memory Map generator &amp; NVS blob parser</td>
+</tr>
+<tr>
 <td><a href="https://github.com/gmozzff/gmozzff.github.io"><b>gmozzff.github.io</b></a></td>
-<td><code>GitHub Pages</code> · <code>Shell</code></td>
-<td>Personal web &amp; technical blog site powered by GitHub Pages</td>
+<td><code>Jekyll</code> · <code>Chirpy</code></td>
+<td>Personal Reverse Engineering &amp; Pwn blog and CTF writeups</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gmozzff/-gmozzff.github.io"><b>-gmozzff.github.io</b></a></td>
