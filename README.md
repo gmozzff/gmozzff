@@ -16,6 +16,8 @@ alt="Terminal Typing Intro"
 <p>
 <a href="https://github.com/gmozzff"><img src="https://img.shields.io/badge/GitHub-gmozzff-0D1117?style=flat-square&logo=github&logoColor=3FB950" alt="GitHub" /></a>
 <a href="https://gmozzff.github.io"><img src="https://img.shields.io/badge/Site-gmozzff.github.io-0D1117?style=flat-square&logo=githubpages&logoColor=58A6FF" alt="Website" /></a>
+<a href="https://www.facebook.com/gmozzff/"><img src="https://img.shields.io/badge/Facebook-gmozzff-0D1117?style=flat-square&logo=facebook&logoColor=58A6FF" alt="Facebook" /></a>
+<a href="mailto:nguyenductu2007hg@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-0D1117?style=flat-square&logo=gmail&logoColor=D94B4B" alt="Gmail" /></a>
 <a href="https://guns.lol/Tamm_Nguyenn"><img src="https://img.shields.io/badge/Links-Tamm__Nguyenn-0D1117?style=flat-square&logo=linktree&logoColor=C9D1D9" alt="Bio Links" /></a>
 </p>
 
@@ -133,6 +135,12 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 </a>
 <a href="https://gmozzff.github.io">
 <img src="https://img.shields.io/badge/Website-gmozzff.github.io-0D1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF" alt="Website" />
+</a>
+<a href="https://www.facebook.com/gmozzff/">
+<img src="https://img.shields.io/badge/Facebook-gmozzff-0D1117?style=for-the-badge&logo=facebook&logoColor=58A6FF" alt="Facebook" />
+</a>
+<a href="mailto:nguyenductu2007hg@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-nguyenductu2007hg-0D1117?style=for-the-badge&logo=gmail&logoColor=D94B4B" alt="Gmail" />
 </a>
 <a href="https://guns.lol/Tamm_Nguyenn">
 <img src="https://img.shields.io/badge/Profile-Tamm__Nguyenn-0D1117?style=for-the-badge&logo=linktree&logoColor=C9D1D9" alt="Profile Links" />
