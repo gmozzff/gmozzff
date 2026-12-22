@@ -108,6 +108,26 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <td>Zero-dependency ESP32/ESP32-C3 flash dump analyzer, partition carver, Ghidra Memory Map generator &amp; NVS blob parser</td>
 </tr>
 <tr>
+<td><a href="https://github.com/gmozzff/corelens"><b>corelens</b></a></td>
+<td><code>Python</code> · <code>ELF</code></td>
+<td>Static Linux ELF core dump and NT_FILE mapping analyzer in pure Python</td>
+</tr>
+<tr>
+<td><a href="https://github.com/gmozzff/ropfind"><b>ropfind</b></a></td>
+<td><code>Python</code> · <code>ROP</code></td>
+<td>Dependency-free heuristic ROP gadget finder for x86-64 and RISC-V ELF binaries</td>
+</tr>
+<tr>
+<td><a href="https://github.com/gmozzff/pwnlab"><b>pwnlab</b></a></td>
+<td><code>Python</code> · <code>Pwn</code></td>
+<td>Offline ELF triage and CTF workspace scaffolding with optional pinned glibc</td>
+</tr>
+<tr>
+<td><a href="https://github.com/gmozzff/binhash"><b>binhash</b></a></td>
+<td><code>Python</code> · <code>Analysis</code></td>
+<td>Static crypto signature, entropy, and packer triage for ELF, PE, and raw files</td>
+</tr>
+<tr>
 <td><a href="https://github.com/gmozzff/gmozzff.github.io"><b>gmozzff.github.io</b></a></td>
 <td><code>Jekyll</code> · <code>Chirpy</code></td>
 <td>Personal Reverse Engineering &amp; Pwn blog and CTF writeups</td>
