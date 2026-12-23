@@ -131,10 +131,6 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <td><code>Jekyll</code> · <code>Chirpy</code></td>
 <td>Personal Reverse Engineering &amp; Pwn blog and CTF writeups</td>
 </tr>
-<tr>
-<td><code>Shell</code></td>
-<td>Public profile landing repository linking to <a href="https://guns.lol/Tamm_Nguyenn">guns.lol/Tamm_Nguyenn</a></td>
-</tr>
 </tbody>
 </table>
 
