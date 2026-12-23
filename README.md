@@ -4,16 +4,17 @@
 
 <a href="https://github.com/gmozzff">
 <img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=tamm%40gmozzff%3A~%24+whoami;Cyber+Security+Enthusiast+%7C+CTF+Player+%7C+Developer;Reverse+Engineering+%7C+Binary+Exploitation+(Pwn);Python+%7C+C+%7C+C%2B%2B+%7C+Low-Level+Systems"
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=tamm%40gmozzff%3A~%24+whoami;Cyber+Security+Enthusiast+%7C+CTF+Player+%7C+Developer;Reverse+Engineering+%7C+Pwn+%7C+Embedded+Firmware;Python+%7C+C+%7C+C%2B%2B+%7C+Low-Level+Systems"
 alt="Terminal Typing Intro"
 />
 </a>
 
 <p>
-<sub>Exploring low-level internals, breaking binaries to understand how they work, and writing clean code.</sub>
+<sub>Exploring low-level internals, breaking binaries to understand how they work, and building zero-dependency security tools.</sub>
 </p>
 
 <p>
+<a href="https://gmozzff.github.io"><img src="https://img.shields.io/badge/Blog-gmozzff.github.io-0D1117?style=flat-square&logo=jekyll&logoColor=D94B4B" alt="Blog" /></a>
 <a href="https://github.com/gmozzff"><img src="https://img.shields.io/badge/GitHub-gmozzff-0D1117?style=flat-square&logo=github&logoColor=3FB950" alt="GitHub" /></a>
 <a href="https://www.facebook.com/gmozzff/"><img src="https://img.shields.io/badge/Facebook-gmozzff-0D1117?style=flat-square&logo=facebook&logoColor=58A6FF" alt="Facebook" /></a>
 <a href="mailto:nguyenductu2007hg@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-0D1117?style=flat-square&logo=gmail&logoColor=D94B4B" alt="Gmail" /></a>
@@ -27,12 +28,12 @@ alt="Terminal Typing Intro"
 <pre><code>tamm@gmozzff:~$ cat about.txt
 Name        : Tamm (@gmozzff)
 Role        : Cyber Security Enthusiast | CTF Player | Developer
-Focus       : Reverse Engineering, Binary Exploitation (Pwn), Low-Level Systems
-Languages   : Python, C, C++
-Practice    : Capture The Flag (CTF) — RE &amp; Pwn
+Focus       : Reverse Engineering, Binary Exploitation (Pwn), Embedded Firmware
+Languages   : Python, C, C++, Bash
+Practice    : Capture The Flag (CTF) — RE, Pwn &amp; ESP32/RISC-V Firmware
 Mindset     : Understand the abstraction, inspect the binary, build resilient software.</code></pre>
 
-<p>Mình tập trung vào mảng <b>Reverse Engineering</b>, <b>Binary Exploitation (Pwn)</b> và <b>Phát triển phần mềm</b>. Mình thích tìm hiểu cơ chế vận hành ở tầng thấp (bộ nhớ, biên dịch, cấu trúc tệp thực thi) để phân tích mã nhị phân, viết script khai thác và xây dựng phần mềm gọn sạch.</p>
+<p>I focus on <b>Reverse Engineering</b>, <b>Binary Exploitation (Pwn)</b>, and <b>Embedded Firmware Analysis</b>. I enjoy digging into low-level internals—ELF structures, dynamic linking, memory layouts, and RISC-V/ESP32 firmware—to write exploit scripts and build portable, zero-dependency Python CLI tools.</p>
 
 <h2><code>$ ./tech_stack.sh</code></h2>
 
@@ -45,7 +46,7 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <h3>RE &amp; Pwn Tools</h3>
 
 <p>
-<img src="https://img.shields.io/badge/GDB-PEDA%20%2F%20pwndbg-0D1117?style=flat-square&logo=gnu&logoColor=3FB950" alt="GDB" />
+<img src="https://img.shields.io/badge/GDB-pwndbg%20%2F%20GEF-0D1117?style=flat-square&logo=gnu&logoColor=3FB950" alt="GDB" />
 <img src="https://img.shields.io/badge/pwntools-Python-0D1117?style=flat-square&logo=python&logoColor=58A6FF" alt="pwntools" />
 <img src="https://img.shields.io/badge/Ghidra-Reverse%20Engineering-0D1117?style=flat-square&logoColor=3FB950" alt="Ghidra" />
 <img src="https://img.shields.io/badge/IDA-Disassembler-0D1117?style=flat-square&logoColor=58A6FF" alt="IDA" />
@@ -72,15 +73,19 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <tbody>
 <tr>
 <td><b>Reverse Engineering</b></td>
-<td>Static &amp; dynamic binary analysis, x86/x64 assembly reading, decompilation workflow, control-flow &amp; obfuscation analysis</td>
+<td>Static &amp; dynamic binary analysis, x86/x64 &amp; RISC-V assembly, Ghidra/IDA workflows, control-flow &amp; obfuscation analysis</td>
 </tr>
 <tr>
 <td><b>Binary Exploitation (Pwn)</b></td>
-<td>Memory layout, stack/heap internals, ROP chains, binary mitigations (ASLR, NX, PIE, Canary), exploit scripting with Python/pwntools</td>
+<td>ELF internals, PLT/GOT dynamic linking, stack/heap memory, ROP chains, mitigations (ASLR, NX, PIE, Canary, RELRO), Python/pwntools</td>
+</tr>
+<tr>
+<td><b>Embedded Firmware</b></td>
+<td>ESP32 / ESP32-C3 flash dumps, partition table carving, <code>0xE9</code> image headers, NVS blobs, and Ghidra memory mapping</td>
 </tr>
 <tr>
 <td><b>CTF &amp; Writeups</b></td>
-<td>Practicing RE &amp; Pwn challenges and documenting technical writeups on <a href="https://gmozzff.github.io">gmozzff.github.io</a></td>
+<td>Solving RE, Pwn &amp; firmware challenges and publishing English technical writeups on <a href="https://gmozzff.github.io">gmozzff.github.io</a></td>
 </tr>
 </tbody>
 </table>
@@ -104,17 +109,17 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <tr>
 <td><a href="https://github.com/gmozzff/espkit"><b>espkit</b></a></td>
 <td><code>Python</code> · <code>ESP32</code></td>
-<td>Zero-dependency ESP32/ESP32-C3 flash dump analyzer, partition carver, Ghidra Memory Map generator &amp; NVS blob parser</td>
+<td>Zero-dependency ESP32/ESP32-C3 flash dump analyzer, partition carver, Ghidra memory map generator &amp; NVS blob parser</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gmozzff/corelens"><b>corelens</b></a></td>
 <td><code>Python</code> · <code>ELF</code></td>
-<td>Static Linux ELF core dump and NT_FILE mapping analyzer in pure Python</td>
+<td>Static Linux ELF core dump and <code>NT_FILE</code> mapping analyzer in pure Python</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gmozzff/ropfind"><b>ropfind</b></a></td>
 <td><code>Python</code> · <code>ROP</code></td>
-<td>Dependency-free heuristic ROP gadget finder for x86-64 and RISC-V ELF binaries</td>
+<td>Dependency-free heuristic ROP gadget finder for x86-64, x86, RISC-V, and AArch64 ELF binaries</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gmozzff/pwnlab"><b>pwnlab</b></a></td>
@@ -129,11 +134,12 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <tr>
 <td><a href="https://github.com/gmozzff/gmozzff.github.io"><b>gmozzff.github.io</b></a></td>
 <td><code>Jekyll</code> · <code>Chirpy</code></td>
-<td>Personal Reverse Engineering &amp; Pwn blog and CTF writeups</td>
+<td>Personal Reverse Engineering, Pwn &amp; Firmware blog and CTF writeups</td>
 </tr>
 </tbody>
 </table>
 
+<p><sub>Read the architecture notes behind all six zero-dependency Python CLI tools on <a href="https://gmozzff.github.io/posts/building-a-zero-dependency-re-pwn-cli-toolkit/">gmozzff.github.io</a>.</sub></p>
 
 <h2><code>$ ./github_stats.py --user gmozzff</code></h2>
 
@@ -149,10 +155,11 @@ Mindset     : Understand the abstraction, inspect the binary, build resilient so
 <h2><code>$ ping gmozzff</code></h2>
 
 <p>
+<a href="https://gmozzff.github.io">
+<img src="https://img.shields.io/badge/Blog-gmozzff.github.io-0D1117?style=for-the-badge&logo=jekyll&logoColor=D94B4B" alt="Blog" />
+</a>
 <a href="https://github.com/gmozzff">
 <img src="https://img.shields.io/badge/GitHub-gmozzff-0D1117?style=for-the-badge&logo=github&logoColor=3FB950" alt="GitHub" />
-</a>
-<a href="https://gmozzff.github.io">
 </a>
 <a href="https://www.facebook.com/gmozzff/">
 <img src="https://img.shields.io/badge/Facebook-gmozzff-0D1117?style=for-the-badge&logo=facebook&logoColor=58A6FF" alt="Facebook" />
